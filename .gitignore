@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# Environment / Secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
