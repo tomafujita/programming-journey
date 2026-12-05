@@ -1,4 +1,5 @@
 # programming-journey
+<<<<<<< HEAD
 
 2026年12月1日から始めるYouTube検証企画用のプログラミング学習リポジトリです。
 毎日30分の学習内容を記録し、ゼロから少しずつ積み上げていきます。
@@ -22,3 +23,6 @@ git add .
 git commit -m "Day 1: 学習内容メモ"
 git push
 ```
+=======
+YouTube検証企画：毎日30分のプログラミング学習記録（Python → GAS → HTML/CSS → TypeScript → SQL）
+>>>>>>> 57c7d860b7b5dbd399ba3194d48ed754a5cad588
